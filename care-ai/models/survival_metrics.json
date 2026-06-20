@@ -1,0 +1,14 @@
+{
+  "concordance_index": 0.5787,
+  "hazard_ratios": {
+    "age": 1.0121,
+    "time_in_hospital": 1.0145,
+    "num_medications": 1.0039,
+    "num_lab_procedures": 1.0009,
+    "number_diagnoses": 1.037,
+    "insulin": 0.9975,
+    "diabetesMed": 1.0931,
+    "discharge_disposition_id": 1.017,
+    "admission_source_id": 1.0024
+  }
+}

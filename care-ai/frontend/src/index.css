@@ -1,0 +1,49 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #060d1a;
+  --bg-mid: #091525;
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface2: rgba(255, 255, 255, 0.07);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-active: rgba(0, 212, 255, 0.4);
+  --primary: #00d4ff;
+  --primary-dim: rgba(0, 212, 255, 0.12);
+  --low: #00e676;
+  --low-dim: rgba(0, 230, 118, 0.12);
+  --moderate: #ffab40;
+  --moderate-dim: rgba(255, 171, 64, 0.12);
+  --high: #ff5252;
+  --high-dim: rgba(255, 82, 82, 0.12);
+  --text: #ddeeff;
+  --text-muted: rgba(221, 238, 255, 0.42);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 70% 50% at 15% -5%, rgba(0, 100, 255, 0.13) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 88% 105%, rgba(120, 40, 220, 0.09) 0%, transparent 55%);
+  background-attachment: fixed;
+}
+
+button { cursor: pointer; font-family: inherit; border: none; outline: none; }
+input, select { font-family: inherit; color: var(--text); }
+select { appearance: none; -webkit-appearance: none; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0, 212, 255, 0.2); border-radius: 2px; }
+
+#root { min-height: 100vh; display: flex; flex-direction: column; }
